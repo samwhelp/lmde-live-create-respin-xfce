@@ -53,9 +53,9 @@ function portal_live_debianlive_config_install () {
 
 	core_check_permission
 
-	print_info "Config /etc/live/config.config.d ..."
+	print_info "Config /etc/live/config.conf.d ..."
 	model_live_debianlive_config_install
-	judge "Config /etc/live/config.config.d"
+	judge "Config /etc/live/config.conf.d"
 
 }
 
